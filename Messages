@@ -29,23 +29,122 @@ ATTENTION. It is slightly windy.
 I have no other sentences. It is slightly breezy.
 =======================================================================slight wind above ^
 Incoming Information. It is windy, sir.
- Attention. Detectable wind is present.
- There is a moderate wind currently.
- I am experiencing mild atmospheric resistance.
- Wind conditions are active at the present moment.
- Reminder Incoming. The wind appears to be increasing, sir.
- I would recommend securing any hats, sir.
- The wind is reasonably strong currently.
- Atmospheric movement has reached noticeable levels.
+Attention. Detectable wind is present.
+There is a moderate wind currently.
+I am experiencing mild atmospheric resistance.
+Wind conditions are active at the present moment.
+Reminder Incoming. The wind appears to be increasing, sir.
+I would recommend securing any hats, sir.
+The wind is reasonably strong currently.
+Atmospheric movement has reached noticeable levels.
 ======================================================================windy above ^
 Attention. Wind conditions are becoming severe, sir.
- Incoming Information. It is very windy indeed.
- I am registering substantial atmospheric movement.
- The wind is quite determined today, sir.
- Warning. Loose objects may become less attached to their surroundings.
- I would advise caution. The wind is remarkably energetic.
- This amount of wind seems unnecessary, sir.
- Atmospheric conditions are vigorously mobile.
- Attention. The wind is attempting to be the dominant life form.
- I believe remaining attached to the ground would be advantageous, sir.
- ====================================================================== very windy above ^
+Incoming Information. It is very windy indeed.
+I am registering substantial atmospheric movement.
+The wind is quite determined today, sir.
+Warning. Loose objects may become less attached to their surroundings.
+I would advise caution. The wind is remarkably energetic.
+This amount of wind seems unnecessary, sir.
+Atmospheric conditions are vigorously mobile.
+Attention. The wind is attempting to be the dominant life form.
+====================================================================== very windy above ^
+ Incoming Information. It is freezing, sir.
+ Attention. Ambient temperature is extremely low.
+ I would advise additional layers, sir.
+ The air appears to have misplaced its warmth.
+ Temperature readings are most unfavorable.
+ Reminder Incoming. It is cold enough to be noticed.
+ I am very pleased not to have fingers, sir.
+ The temperature is currently at freezing levels.
+ Attention. Thermal conditions are sub-optimal.
+======================================================================= freezing temperature above ^
+There is a chill in the air currently.
+ Incoming Information. It is rather cold, sir.
+ Attention. Temperature levels are below comfortable parameters.
+ You may require a coat, sir.
+ I detect notable coldness.
+ The air temperature has become unfriendly.
+ Reminder Incoming. It is cold outside.
+ I would advise retaining your body heat, sir.
+ Conditions are presently quite chilly.
+======================================================================= cold temperature above ^
+Temperature readings are acceptable, sir.
+Incoming Information. The temperature is mild.
+There is no significant thermal concern.
+Conditions are pleasantly temperate.
+The atmosphere appears well balanced.
+Attention. Temperature levels are unremarkable.
+I have no temperature-related warnings, sir.
+The weather is behaving itself today.
+Ambient conditions appear comfortable.
+======================================================================= mild temperature above ^
+Incoming Information. It is warm, sir.
+Attention. Elevated temperature levels detected.
+The air has become pleasantly warm.
+Conditions are currently quite agreeable.
+You may find a coat unnecessary, sir.
+Temperature levels are above average.
+I calculate a reduced probability of shivering.
+The atmosphere has gained enthusiasm.
+There is considerable warmth present.
+======================================================================= warm temperature above ^
+Attention. It is very warm, sir.
+Incoming Information. Temperature levels are high.
+The atmosphere appears unusually enthusiastic.
+I recommend hydration, sir.
+The temperature is becoming excessive.
+Reminder Incoming. Direct sunlight may be ambitious today.
+Thermal conditions are approaching uncomfortable levels.
+The air is considerably warmer than necessary.
+I am detecting substantial heat.
+======================================================================= hot temperature above ^
+Incoming Information. No rain detected.
+Attention. Precipitation levels are currently zero.
+The sky appears to be withholding rain.
+There is no rainfall at present, sir.
+All available evidence suggests dryness.
+Reminder Incoming. It is not raining.
+My precipitation sensors are thoroughly bored.
+The atmosphere is presently retaining its water.
+No rainfall is occurring currently.
+======================================================================= no rain above ^
+Incoming Information. Light rain detected.
+Attention. Minor precipitation is occurring.
+There is a slight rainfall currently, sir.
+A modest amount of rain is falling.
+Reminder Incoming. An umbrella may prove useful.
+The sky has initiated a low-level dripping procedure.
+Rainfall is light but measurable.
+It is drizzling, sir.
+Precipitation remains mild at this time.
+======================================================================= light rain above ^
+Attention. Rainfall is now established.
+Incoming Information. It is raining, sir.
+Steady precipitation is occurring currently.
+The atmosphere is distributing water.
+Rain activity is moderate.
+Reminder Incoming. Remaining dry may be challenging.
+An umbrella is strongly recommended, sir.
+Precipitation levels have become noteworthy.
+The sky appears committed to raining.
+======================================================================= moderate rain above ^
+Attention. Heavy rainfall detected.
+Incoming Information. The rain appears extremely motivated.
+Substantial precipitation is in progress.
+The atmosphere is dispensing water with confidence.
+I recommend immediate waterproofing measures, sir.
+Rainfall intensity is currently high.
+Remaining dry is becoming statistically unlikely.
+Attention. The sky is being unnecessarily wet.
+Precipitation levels are approaching excessive values.
+======================================================================= heavy rain above ^
+WARNING. Rainfall has become severe.
+Incoming Information. The sky appears to be leaking, sir.
+Attention. Exceptional precipitation detected.
+I advise caution when travelling.
+Rainfall intensity is remarkably high.
+Remaining outdoors may become inefficient, sir.
+The atmosphere is releasing water at an alarming rate.
+Warning. Visibility may be reduced.
+I am registering a frankly unreasonable amount of rain.
+======================================================================= extreme rain above ^
