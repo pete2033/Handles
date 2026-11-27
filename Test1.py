@@ -14,11 +14,11 @@ def getWeather():
     APIkey=APIfile.readline()
     response=requests.get("https://data.hub.api.metoffice.gov.uk/sitespecific/v0/point/hourly?excludeParamterMetadata=true&includeLocationName=true&latitude=53.788123&longitude=-1.528409",headers = {
         "ApiKey": APIkey})
-    print(response.status_code)
+    #print(response.status_code)
     responseAsJSON=response.json()
-    print(responseAsJSON['features'][0]['properties']['modelRunDate'])
-    print(responseAsJSON['features'][0]['properties']['timeSeries'][0])
-    print(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature'])
+    #print(responseAsJSON['features'][0]['properties']['modelRunDate'])
+    #print(responseAsJSON['features'][0]['properties']['timeSeries'][0])
+    #print(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature'])
     return responseAsJSON
 
 #getWeather()
@@ -43,45 +43,43 @@ def getMessageWind():
     if float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['windGustSpeed10m']) < 0.00:
         RandomMessage("windMSGnot")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['windGustSpeed10m']) < 5.00:
-        print("slight breeze")
+        RandomMessage("windMSGslight")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['windGustSpeed10m']) < 10.00:
-        print("windy")
+        RandomMessage("windMSGwindy")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['windGustSpeed10m']) < 20.00:
-        print("quite windy")
+        RandomMessage("windMSGvery")
     else:
-        print("I wouldn't")
+        RandomMessage("windMSGBad")
 
 def getMessageTemp():
     responseAsJSON = getWeather()
     if float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature']) < 0.00:
-        print("it is literally freezing")
+        RandomMessage("tempMSGfreezing")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature']) < 5.00:
-        print("very cold right now")
+        RandomMessage("tempMSGunder5")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature']) < 10.00:
-        print("rather chilly")
+        RandomMessage("tempMSGunder10")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature']) < 15.00:
-        print("alright")
+        RandomMessage("tempMSGunder15")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['screenTemperature']) < 20.00:
-        print("warm")
+        RandomMessage("tempMSGunder20")
     else:
-        print("hot")
+        RandomMessage("tempMSGunder25")
 
 def getMessageRain():
     responseAsJSON = getWeather()
     if float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['probOfPrecipitation']) < 0.00:
-        print("dry right now")
+        RandomMessage("rainMSGdry")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['probOfPrecipitation']) < 20.00:
-        print("probably won't rain")
+        RandomMessage("rainMSGunder20")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['probOfPrecipitation']) < 40.00:
-        print("might rain")
+        RandomMessage("rainMSGunder40")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['probOfPrecipitation']) < 50.00:
-        print("could rain")
+        RandomMessage("rainMSGunder50")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['probOfPrecipitation']) < 75.00:
-        print("likely will rain")
+        RandomMessage("rainMSGunder75")
     elif float(responseAsJSON['features'][0]['properties']['timeSeries'][0]['probOfPrecipitation']) < 100.00:
-        print("probably will rain")
-    else:
-        print("hmmm")
+        RandomMessage("rainMSGunder100")
 
 
 #print(date.today())
@@ -126,8 +124,8 @@ def getEnding():
 def giveMeFullMoment():
     print("It is",averageTime(),"on",daysOFweek[today],str(int(dateAsList[2]))+str(getEnding())+" of "+str(months[int(dateAsList[1])]))
 
-giveMeFullMoment()
-
+#giveMeFullMoment()
 print(specificTime())
-
 getMessageWind()
+getMessageRain()
+getMessageTemp()
